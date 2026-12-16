@@ -1,0 +1,5 @@
+interface:
+  display_name: "How"
+  short_description: "Explore the codebase and explain how a subsystem works"
+policy:
+  allow_implicit_invocation: false

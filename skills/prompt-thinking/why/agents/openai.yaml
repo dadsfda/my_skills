@@ -1,0 +1,5 @@
+interface:
+  display_name: "Why"
+  short_description: "Trace git history and records to explain design decisions"
+policy:
+  allow_implicit_invocation: false

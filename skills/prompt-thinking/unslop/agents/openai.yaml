@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Strip AI clichés and filler from writing while keeping tone"
+policy:
+  allow_implicit_invocation: false

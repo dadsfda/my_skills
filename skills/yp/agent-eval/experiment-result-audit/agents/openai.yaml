@@ -1,0 +1,4 @@
+interface:
+  display_name: "实验结果准确性复核"
+  short_description: "核验产物、平台评分、评判脚本及能力分类，生成人工校验结论"
+  default_prompt: "请使用 $experiment-result-audit，依据原始Query及现有证据复核产物、平台评分、评判脚本与能力维度和细分标签，并给出人工校验结论。"

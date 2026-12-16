@@ -1,0 +1,5 @@
+interface:
+  display_name: "表格评分脚本修复"
+  short_description: "审查并修复表格 Agent 任务准确性 Python 评分脚本"
+  default_prompt: "用 $spreadsheet-grader-repair 对照原始 Query、原件和产物修复这个 case 的 Python 评分脚本，并复跑历史产物和反例。"
+
