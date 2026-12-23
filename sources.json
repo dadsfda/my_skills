@@ -1,0 +1,116 @@
+{
+  "description": "上游 Skill 同步清单。支持 mode: mirror（默认，自动保留 LOCAL_OVERRIDE 区块）| merge（git merge-file 三方合并）| notify-only（仅提示上游 diff 不改本地）| exclude（跳过）",
+  "sources": [
+    {
+      "name": "startup-minimalist",
+      "repo": "slavingia/skills",
+      "branch": "main",
+      "from": "skills",
+      "to": "skills/startup-minimalist",
+      "license": "MIT",
+      "include": [
+        "company-values",
+        "find-community",
+        "first-customers",
+        "grow-sustainably",
+        "marketing-plan",
+        "minimalist-review",
+        "mvp",
+        "pricing",
+        "processize",
+        "validate-idea"
+      ],
+      "overrides": {}
+    },
+    {
+      "name": "superpowers",
+      "repo": "obra/superpowers",
+      "branch": "main",
+      "from": "skills",
+      "to": "skills/dev-workflow",
+      "license": "MIT",
+      "include": [
+        "brainstorming",
+        "dispatching-parallel-agents",
+        "executing-plans",
+        "finishing-a-development-branch",
+        "receiving-code-review",
+        "requesting-code-review",
+        "subagent-driven-development",
+        "systematic-debugging",
+        "test-driven-development",
+        "using-git-worktrees",
+        "using-superpowers",
+        "verification-before-completion",
+        "writing-plans",
+        "writing-skills"
+      ],
+      "overrides": {}
+    },
+    {
+      "name": "anthropic-frontend-design",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "from": "skills",
+      "to": "skills/frontend-ui",
+      "license": "Apache-2.0",
+      "include": [
+        "frontend-design"
+      ],
+      "overrides": {}
+    },
+    {
+      "name": "vercel-web-design",
+      "repo": "vercel-labs/agent-skills",
+      "branch": "main",
+      "from": "skills",
+      "to": "skills/frontend-ui",
+      "license": "MIT",
+      "include": [
+        "web-design-guidelines"
+      ],
+      "overrides": {}
+    },
+    {
+      "name": "vercel-agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "branch": "main",
+      "from": "skills",
+      "to": "skills/tools-productivity",
+      "license": "Apache-2.0",
+      "include": [
+        "agent-browser"
+      ],
+      "overrides": {}
+    },
+    {
+      "name": "obsidian-skills",
+      "repo": "kepano/obsidian-skills",
+      "branch": "main",
+      "from": "plugins/obsidian/skills",
+      "to": "skills/tools-productivity",
+      "license": "MIT",
+      "include": [
+        "obsidian-markdown"
+      ],
+      "overrides": {}
+    },
+    {
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "branch": "main",
+      "from": "skills",
+      "to": "skills/video-hyperframes",
+      "license": "MIT",
+      "include": [
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "media-use",
+        "reverse-any-video",
+        "style-sampling"
+      ],
+      "overrides": {}
+    }
+  ]
+}
