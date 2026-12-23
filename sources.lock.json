@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T02:03:26.006Z",
+  "sources": {
+    "startup-minimalist": {
+      "repo": "slavingia/skills",
+      "branch": "main",
+      "commit": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70",
+      "syncedAt": "2026-12-23T02:03:01.646Z",
+      "skills": {
+        "company-values": {
+          "mode": "mirror",
+          "upstreamHash": "aea17bb765778d109f9c1ddf82a9ece57dea907ed723dc001144b8c4e28e3820",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "find-community": {
+          "mode": "mirror",
+          "upstreamHash": "9c78c0d28f527f88c78263f76bb85087ef5e77d75cfde4bedacd944cd0a628e4",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "first-customers": {
+          "mode": "mirror",
+          "upstreamHash": "8b7ad863e4d3ca4ff03290ad25a05078b4d3b103492112c03913fa66d4c6e087",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "grow-sustainably": {
+          "mode": "mirror",
+          "upstreamHash": "e6e2d6222493cd01fe1565b1d9335ba4e97322a5a6a9eaf2e9fb6c00c3e58922",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "marketing-plan": {
+          "mode": "mirror",
+          "upstreamHash": "260fbb260126d63310d3706c695455bcc37e232561be37c728b0cc5ebf7e8cba",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "minimalist-review": {
+          "mode": "mirror",
+          "upstreamHash": "325ceb5d81319f3fb1802987ae7448eb90c9c7c6622772498a95133b55e0271d",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "mvp": {
+          "mode": "mirror",
+          "upstreamHash": "59e2ad5c2f9af7adb19667b35113a1fb8dc6bcee3e5ff40cd361f80ca85890cd",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "pricing": {
+          "mode": "mirror",
+          "upstreamHash": "5e7f469513bae8da6e0f2f6bf4275e4c2cc4dc5512022806d5317a52c19f30a6",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "processize": {
+          "mode": "mirror",
+          "upstreamHash": "102ab8e735869996f96a368162e652c22146dcf4b5ce3daeacf1440be2bf9ded",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        },
+        "validate-idea": {
+          "mode": "mirror",
+          "upstreamHash": "73c74ab84bee80b7a3960e176c5b38b504beacc7a6daee2ae3f156f531474e6b",
+          "syncedSha": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70"
+        }
+      }
+    },
+    "superpowers": {
+      "repo": "obra/superpowers",
+      "branch": "main",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "syncedAt": "2026-12-23T02:03:04.561Z",
+      "skills": {
+        "brainstorming": {
+          "mode": "mirror",
+          "upstreamHash": "d931e6f2a04ba8080f63fc0f4dd028d49025136f69a6ebdc7143a87cf2264fd3",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "dispatching-parallel-agents": {
+          "mode": "mirror",
+          "upstreamHash": "1acb899b23c2bdb5af5961e7b97ba43fb2a5593822db755747ef3d5db9f825a4",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "executing-plans": {
+          "mode": "mirror",
+          "upstreamHash": "cbd216aff16fdb5e8409586d6a5ebc4079c8c40ddb144602ce924d123c3c702e",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "finishing-a-development-branch": {
+          "mode": "mirror",
+          "upstreamHash": "fe5f3d3ca3e5deb812b6561c99680e4767b89df4d153f948d0bdcb167cdc9158",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "receiving-code-review": {
+          "mode": "mirror",
+          "upstreamHash": "e5dd23be2d93f751c8b28d647c4b139754aedfe75648cd8e1100e47f5da0c3c5",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "requesting-code-review": {
+          "mode": "mirror",
+          "upstreamHash": "d82aa5f267ea89177072b869bec705de505c0da4e77b0dc63fccf2c78cea27dd",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "subagent-driven-development": {
+          "mode": "mirror",
+          "upstreamHash": "d209b2d848e402776d4544341c06aac07d171af79911eeed2068b2111a433d31",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "systematic-debugging": {
+          "mode": "mirror",
+          "upstreamHash": "7367e2614a0ab0228a7718048ebf3faf7d94150249bd5d2dac4730ab7ba90a77",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "test-driven-development": {
+          "mode": "mirror",
+          "upstreamHash": "8e8772822d25e4dfc9295cf4526c6251a10458c7417ac50c4b42e5d9fc91e0b0",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "using-git-worktrees": {
+          "mode": "mirror",
+          "upstreamHash": "c6afd0747e4e8545ec718e60717a9d5f6397b9356fe333381610837891aae93a",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "using-superpowers": {
+          "mode": "mirror",
+          "upstreamHash": "35ef24c559fb730df6f8ffa139bb81969b6059c76423382c989651a26236c28f",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "verification-before-completion": {
+          "mode": "mirror",
+          "upstreamHash": "d8a53168f152b6163bd3447f7d4c20b6b4cddf6bd907f9aa5856b514c032db0e",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "writing-plans": {
+          "mode": "mirror",
+          "upstreamHash": "0da342a77f570d0d12cce3f8e67a1dbc430c7810e7677afc9551103985796cb2",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        },
+        "writing-skills": {
+          "mode": "mirror",
+          "upstreamHash": "d1d81ffd3e0f4299b448aa6dd7b78be0467659d0d90d4c7d5c8df00f7db8750d",
+          "syncedSha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+        }
+      }
+    },
+    "anthropic-frontend-design": {
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "syncedAt": "2026-12-23T02:03:07.215Z",
+      "skills": {
+        "frontend-design": {
+          "mode": "mirror",
+          "upstreamHash": "7e9c2af00fd5b3144f49ce6fb1b16037b392ab9c2f049423b0b6114d99381ba2",
+          "syncedSha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+        }
+      }
+    },
+    "vercel-web-design": {
+      "repo": "vercel-labs/agent-skills",
+      "branch": "main",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "syncedAt": "2026-12-23T02:03:12.717Z",
+      "skills": {
+        "web-design-guidelines": {
+          "mode": "mirror",
+          "upstreamHash": "fcbcb524bfd79565d5140f0e6e29d36a88359b408551f1d27240b6c9cdb5b130",
+          "syncedSha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+        }
+      }
+    },
+    "vercel-agent-browser": {
+      "repo": "vercel-labs/agent-browser",
+      "branch": "main",
+      "commit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
+      "syncedAt": "2026-12-23T02:03:15.487Z",
+      "skills": {
+        "agent-browser": {
+          "mode": "mirror",
+          "upstreamHash": "8363946113c87ccae8571d1fd05c82fd9919ee608791a6aa119fc3fa1bb4b62a",
+          "syncedSha": "4afc37cda839e2b6c6811c8967cfea98e8193492"
+        }
+      }
+    },
+    "obsidian-skills": {
+      "repo": "kepano/obsidian-skills",
+      "branch": "main",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "syncedAt": "2026-12-23T02:03:17.547Z",
+      "skills": {
+        "obsidian-markdown": {
+          "mode": "mirror",
+          "upstreamHash": "136352db48b7efa2c802d3cb0def8f75640c720bae07978defce3d957313767a",
+          "syncedSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+        }
+      }
+    },
+    "hyperframes": {
+      "repo": "heygen-com/hyperframes",
+      "branch": "main",
+      "commit": "018e93a9156955fb7d081748b811a2be6ee30016",
+      "syncedAt": "2026-12-23T02:03:26.006Z",
+      "skills": {
+        "hyperframes": {
+          "mode": "mirror",
+          "upstreamHash": "ccd19fa35a1b6ff96a6e8ff5a5839ae55b5d195994d63051c74decd63349ebd0",
+          "syncedSha": "018e93a9156955fb7d081748b811a2be6ee30016"
+        },
+        "hyperframes-cli": {
+          "mode": "mirror",
+          "upstreamHash": "cf89cf2f58b48ea77ce1078117f40ec5d107940cc1c78b9d637064b36687e93b",
+          "syncedSha": "018e93a9156955fb7d081748b811a2be6ee30016"
+        },
+        "hyperframes-registry": {
+          "mode": "mirror",
+          "upstreamHash": "36239f055fd3d7c75e857b40376788d826f9bf31aee2786adb3df13d5e7a660a",
+          "syncedSha": "018e93a9156955fb7d081748b811a2be6ee30016"
+        },
+        "media-use": {
+          "mode": "mirror",
+          "upstreamHash": "c52c1eb124c60cc58ece47c5072506feb18996b529596bd3ea34ed900ea7454a",
+          "syncedSha": "018e93a9156955fb7d081748b811a2be6ee30016"
+        },
+        "reverse-any-video": {
+          "mode": "mirror",
+          "upstreamHash": "2b6f90a3a1453060dfb56ef841aa8421aeac0e2603b8c7f8194c007c5bcb4a10",
+          "syncedSha": "018e93a9156955fb7d081748b811a2be6ee30016"
+        },
+        "style-sampling": {
+          "mode": "mirror",
+          "upstreamHash": "b875545cffdd245702626e9782550e73064ed1627618481f6352e9de6f71371a",
+          "syncedSha": "018e93a9156955fb7d081748b811a2be6ee30016"
+        }
+      }
+    }
+  }
+}
