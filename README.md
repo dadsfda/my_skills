@@ -1,6 +1,6 @@
 # My Skills
 
-个人 Agent Skills 集合（共 **84** 个独立 Skill），按 **8 大功能分类**组织在 `skills/<category>/<skill-name>/` 下，已剔除 Codex 内置/系统自带技能与重复副本，兼容 `npx skills`、Codex、Claude Code、Antigravity 等工具使用。
+个人 Agent Skills 集合（共 **90** 个独立 Skill），按 **8 大功能分类**组织在 `skills/<category>/<skill-name>/` 下，已剔除 Codex 内置/系统自带技能与重复副本，兼容 `npx skills`、Codex、Claude Code、Antigravity 等工具使用。
 
 ## 目录结构
 
@@ -14,7 +14,7 @@ my_skills/
     │   ├── agent-eval/      # Agent 评测与质检（2）
     │   ├── content-ops/     # 内容与账号运营（1）
     │   └── life/            # 生活与升学工具（1）
-    ├── dev-workflow/        # 研发工作流与工程验证（18）
+    ├── dev-workflow/        # 研发工作流与工程验证（24）
     ├── prompt-thinking/     # 思考追问、代码拆解与写作表达（9）
     ├── frontend-ui/         # 前端设计与 UI 规范（3）
     ├── academic-research/   # 学术科研与论文发表（26）
@@ -76,7 +76,7 @@ npx skills add dadsfda/my_skills --skill artist-frontend-polish
 | :--- | :--- |
 | [`guangdong-gaokao-volunteer`](skills/yp/life/guangdong-gaokao-volunteer/SKILL.md) | 广东高考志愿填报助手（排位定位、院校专业组与风险分级）。 |
 
-### 2. 研发工作流与工程验证 · `skills/dev-workflow/`（18）
+### 2. 研发工作流与工程验证 · `skills/dev-workflow/`（24）
 
 | Skill | 简介 |
 | :--- | :--- |
@@ -98,6 +98,12 @@ npx skills add dadsfda/my_skills --skill artist-frontend-polish
 | [`handoff`](skills/dev-workflow/handoff/SKILL.md) | 将当前会话浓缩为交接文档，便于新会话无缝接手。 |
 | [`create-verification-skill`](skills/dev-workflow/create-verification-skill/SKILL.md) | 为具体项目生成模拟真实用户行为的端到端验证 Skill。 |
 | [`maintain-verification-skill`](skills/dev-workflow/maintain-verification-skill/SKILL.md) | 定期审计与维护项目本地验证 Skill 与功能映射表。 |
+| [`code-review`](skills/dev-workflow/code-review/SKILL.md) | 基于指定基准点按编码规范与需求规格双维度并行审查变更。 |
+| [`codebase-design`](skills/dev-workflow/codebase-design/SKILL.md) | 深度模块（Deep Modules）架构设计词汇表与接口划分原则。 |
+| [`domain-modeling`](skills/dev-workflow/domain-modeling/SKILL.md) | 主动构建与打磨项目领域模型、`GLOSSARY.md` 术语表与 ADR 架构决策记录。 |
+| [`improve-codebase-architecture`](skills/dev-workflow/improve-codebase-architecture/SKILL.md) | 扫描代码库架构深化机会、生成可视化 HTML 报告并逐项拷问重构方案。 |
+| [`retro`](skills/dev-workflow/retro/SKILL.md) | 对编程会话执行复盘，提炼改进 Agent 工作环境与规范的建议。 |
+| [`writing-for-agents`](skills/dev-workflow/writing-for-agents/SKILL.md) | 编写面向 AI Agent 的 Skill、`AGENTS.md` / `CLAUDE.md` 与上下文指引规范。 |
 
 ### 3. 思考追问、代码拆解与写作表达 · `skills/prompt-thinking/`（9）
 
