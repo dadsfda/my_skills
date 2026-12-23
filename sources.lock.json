@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T02:03:26.006Z",
+  "updatedAt": "2026-12-23T02:29:50.564Z",
   "sources": {
     "startup-minimalist": {
       "repo": "slavingia/skills",
       "branch": "main",
       "commit": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70",
-      "syncedAt": "2026-12-23T02:03:01.646Z",
+      "syncedAt": "2026-12-23T02:29:44.969Z",
       "skills": {
         "company-values": {
           "mode": "mirror",
@@ -64,7 +64,7 @@
       "repo": "obra/superpowers",
       "branch": "main",
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
-      "syncedAt": "2026-12-23T02:03:04.561Z",
+      "syncedAt": "2026-12-23T02:29:45.922Z",
       "skills": {
         "brainstorming": {
           "mode": "mirror",
@@ -142,7 +142,7 @@
       "repo": "anthropics/skills",
       "branch": "main",
       "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
-      "syncedAt": "2026-12-23T02:03:07.215Z",
+      "syncedAt": "2026-12-23T02:29:46.673Z",
       "skills": {
         "frontend-design": {
           "mode": "mirror",
@@ -155,7 +155,7 @@
       "repo": "vercel-labs/agent-skills",
       "branch": "main",
       "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-      "syncedAt": "2026-12-23T02:03:12.717Z",
+      "syncedAt": "2026-12-23T02:29:47.513Z",
       "skills": {
         "web-design-guidelines": {
           "mode": "mirror",
@@ -168,7 +168,7 @@
       "repo": "vercel-labs/agent-browser",
       "branch": "main",
       "commit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
-      "syncedAt": "2026-12-23T02:03:15.487Z",
+      "syncedAt": "2026-12-23T02:29:48.436Z",
       "skills": {
         "agent-browser": {
           "mode": "mirror",
@@ -181,7 +181,7 @@
       "repo": "kepano/obsidian-skills",
       "branch": "main",
       "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
-      "syncedAt": "2026-12-23T02:03:17.547Z",
+      "syncedAt": "2026-12-23T02:29:49.075Z",
       "skills": {
         "obsidian-markdown": {
           "mode": "mirror",
@@ -194,7 +194,7 @@
       "repo": "heygen-com/hyperframes",
       "branch": "main",
       "commit": "018e93a9156955fb7d081748b811a2be6ee30016",
-      "syncedAt": "2026-12-23T02:03:26.006Z",
+      "syncedAt": "2026-12-23T02:29:50.564Z",
       "skills": {
         "hyperframes": {
           "mode": "mirror",
