@@ -1,1 +1,58 @@
+name: Sync Upstream Skills
 
+on:
+  schedule:
+    # 每周一北京时间 09:00（UTC 01:00）自动检查上游更新
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "可选：仅同步指定 source 名称（留空则同步全部）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run upstream sync script
+        run: |
+          if [ -n "${{ github.event.inputs.source }}" ]; then
+            node scripts/sync-upstream.mjs --source "${{ github.event.inputs.source }}" --report /tmp/sync-report.md
+          else
+            node scripts/sync-upstream.mjs --report /tmp/sync-report.md
+          fi
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create Pull Request
+        if: steps.diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: chore/sync-upstream-skills
+          delete-branch: true
+          commit-message: "chore: 同步上游 skills 更新"
+          title: "chore: 同步上游 Skills 更新"
+          body-path: /tmp/sync-report.md
+          labels: |
+            upstream-sync
